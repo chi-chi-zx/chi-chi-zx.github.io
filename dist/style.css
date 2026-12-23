@@ -185,11 +185,11 @@ h3 { font-size: 1.125rem; font-weight: 500; }
 .entries p { margin-top: .18rem; color: var(--muted); font-size: 1rem; }
 .entries strong { font-weight: 600; color: var(--body); }
 .entries .links { font-size: 1rem; margin-top: .55rem; }
-.publication-year a.publication-resource[href] {
+.entries a.publication-resource[href] {
   color: #b43772;
   text-decoration-color: currentColor;
 }
-.publication-year a.publication-resource[href]:hover { color: #8c2055; }
+.entries a.publication-resource[href]:hover { color: #8c2055; }
 .roles { row-gap: .75rem; }
 .roles dd span { margin-left: .45rem; color: var(--muted); font-size: 1rem; }
 footer { padding-block: 4.5rem 2rem; font-size: 1rem; color: var(--muted); }
