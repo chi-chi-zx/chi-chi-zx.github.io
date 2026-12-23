@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name</title>
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#about">Your Name</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pubs">Publications</a></li>
+        <li class="projects-nav"><a href="#projects">Projects</a></li>
+        <li><a href="#service">Service</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 个人简介。将头像放到本目录，更新 src 和 alt。 -->
+    <section id="about" aria-labelledby="name">
+      <img class="portrait" src="portrait.svg" width="152" height="190" alt="">
+      <div class="identity">
+        <h1 id="name">Your Name</h1>
+        <p class="interests">Research field · Specialization · Applications</p>
+      </div>
+      <div class="bio">
+        <p>I am a [position] at [institution]. My research focuses on [research area], with a particular interest in [specific question].</p>
+        <p>My current work explores [research topic]. In [project name], I study [problem] using [method or approach].</p>
+        <p>I received my [degree] in [field] from [university], where I worked with [advisor].</p>
+
+        <p class="email">name@example.com</p>
+        <!-- 有真实地址后，给对应的 a 标签加上 href。没有地址的条目只显示文字。 -->
+        <ul class="links" aria-label="Academic profiles and contact">
+          <li><a>Google Scholar</a></li>
+          <li><a>GitHub</a></li>
+          <li><a>Email</a></li>
+          <li><a>CV (PDF)</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 论文。每个 li 是一篇，按年份从新到旧排列。 -->
+    <section id="pubs" aria-labelledby="publications-title">
+      <h2 id="publications-title">Selected Publications</h2>
+      <p class="note">* indicates equal contribution.</p>
+      <ul class="entries">
+        <li>
+          <span class="label">Venue 20XX</span>
+          <div>
+            <h3><a>Title of your most recent paper</a></h3>
+            <p><strong>Your Name*</strong>, Coauthor A*, Coauthor B</p>
+          </div>
+        </li>
+        <li>
+          <span class="label">Venue 20XX</span>
+          <div>
+            <h3><a>Title of a selected publication</a></h3>
+            <p>Coauthor A, <strong>Your Name</strong>, Coauthor B</p>
+          </div>
+        </li>
+        <li>
+          <span class="label">Venue 20XX</span>
+          <div>
+            <h3><a>Title of an earlier paper</a></h3>
+            <p><strong>Your Name</strong>, Coauthor A</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 可选项目栏。移除下一行的 hidden 即可同时显示栏目和顶部导航入口。 -->
+    <section id="projects" hidden aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected Projects</h2>
+      <ul class="entries">
+        <li>
+          <span class="label">20XX</span>
+          <div>
+            <h3><a>Project name</a></h3>
+            <p>A short description of the project and its main result.</p>
+            <ul class="links" aria-label="Project resources">
+              <li><a>Project page</a></li>
+              <li><a>Code</a></li>
+              <li><a>Demo</a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 学术服务。 -->
+    <section id="service" aria-labelledby="service-title">
+      <h2 id="service-title">Academic Service</h2>
+      <dl class="roles">
+        <dt class="label">Reviewer</dt>
+        <dd>Conference or journal <span>20XX–20XX</span></dd>
+        <dt class="label">Organizer</dt>
+        <dd>Workshop or event <span>20XX</span></dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#about">Your Name</a>
+    <span>City, Country</span>
+  </footer>
+</body>
+</html>
