@@ -11,6 +11,7 @@
 - 如需添加简历，将文件放在 `dist/` 下，并在简介的链接列表中添加 `<li><a href="cv.pdf">CV (PDF)</a></li>`。
 - 在 `#news` 更新近期动态。每条动态用一个 `<li>`，最新的放在最上面。日期写在 `<time>` 元素里，`datetime` 可用 `YYYY-MM` 或 `YYYY-MM-DD`。用 `<strong class="venue">` 标出会议或期刊名。
 - 每篇论文对应 `#pubs` 列表中的一个 `<li>`。用 `<strong>` 标出自己的名字。
+- 完整论文列表见 `dist/publications.html`。每个年份有自己的栏目，论文标题链接到原文，另列已核实的代码、项目或数据链接。
 - 在 `<section id="projects" hidden …>` 中移除 `hidden` 即可显示项目及其导航入口。
 - 在 `#service` 中更新审稿年份，或用成对的 `<dt>` 和 `<dd>` 添加学术服务角色。
 
