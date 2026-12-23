@@ -6,12 +6,12 @@
 
 所有展示文字都在 `dist/index.html`，每个栏目都有中文注释。
 
-- 全文替换 `Your Name`，再更新研究方向、简介、邮箱和页脚地点。
-- 将照片放在 `dist/` 下，把 `portrait.svg` 换成照片文件名，并在 `alt` 填写姓名。照片按 4∶5 居中裁切。
-- 给对应的链接补上地址，例如 `<a href="cv.pdf">CV (PDF)</a>`。简历 PDF 也放在 `dist/` 下。邮箱链接使用 `mailto:` 前缀。
-- 每篇论文对应 `#pubs` 列表中的一个 `<li>`。用 `<strong>` 标出自己的名字。无需标记共同一作时，可去掉星号和说明。
+- 在 `#about` 更新研究方向、简介和邮箱。
+- 当前头像来自 [Google Scholar 主页](https://scholar.google.com/citations?hl=en&user=0s-HzGIAAAAJ)。替换时，将新照片放在 `dist/` 下，再更新图片的 `src`。照片按 4∶5 居中裁切。
+- 如需添加简历，将文件放在 `dist/` 下，并在简介的链接列表中添加 `<li><a href="cv.pdf">CV (PDF)</a></li>`。
+- 每篇论文对应 `#pubs` 列表中的一个 `<li>`。用 `<strong>` 标出自己的名字。
 - 在 `<section id="projects" hidden …>` 中移除 `hidden` 即可显示项目及其导航入口。
-- 在 `#service` 中按成对的 `<dt>` 和 `<dd>` 填写学术服务角色、会议或期刊及年份。
+- 在 `#service` 中更新审稿年份，或用成对的 `<dt>` 和 `<dd>` 添加学术服务角色。
 
 ## 样式与字体
 
