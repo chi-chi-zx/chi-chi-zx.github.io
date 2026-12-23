@@ -9,7 +9,7 @@
 - 在 `#about` 更新研究方向、简介和邮箱。
 - 当前头像来自 [Google Scholar 主页](https://scholar.google.com/citations?hl=en&user=0s-HzGIAAAAJ)。替换时，将新照片放在 `dist/` 下，再更新图片的 `src`。照片按 4∶5 居中裁切。
 - 如需添加简历，将文件放在 `dist/` 下，并在简介的链接列表中添加 `<li><a href="cv.pdf">CV (PDF)</a></li>`。
-- 在 `#news` 更新近期动态。每条动态用一个 `<li>`，最新的放在最上面。日期写在 `<time>` 元素里，`datetime` 使用 `YYYY-MM-DD` 格式。
+- 在 `#news` 更新近期动态。每条动态用一个 `<li>`，最新的放在最上面。日期写在 `<time>` 元素里，`datetime` 可用 `YYYY-MM` 或 `YYYY-MM-DD`。用 `<strong class="venue">` 标出会议或期刊名。
 - 每篇论文对应 `#pubs` 列表中的一个 `<li>`。用 `<strong>` 标出自己的名字。
 - 在 `<section id="projects" hidden …>` 中移除 `hidden` 即可显示项目及其导航入口。
 - 在 `#service` 中更新审稿年份，或用成对的 `<dt>` 和 `<dd>` 添加学术服务角色。

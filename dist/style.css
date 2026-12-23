@@ -138,6 +138,19 @@ h3 { font-size: 1.125rem; font-weight: 500; }
 .roles dd span { margin-left: .45rem; color: var(--muted); font-size: 1rem; }
 footer { padding-block: 4.5rem 2rem; font-size: 1rem; color: var(--muted); }
 
+.news-panel {
+  max-block-size: 14rem;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  scrollbar-color: #8296b7 #f4f7fb;
+  border: 1px solid #dbe3ed;
+  border-radius: .4rem;
+}
+.news-panel:focus-visible { outline: 2px solid #1b50d3; outline-offset: 4px; }
+.news-panel .entries > li { padding: .7rem .9rem; }
+.news-panel .entries > li + li { margin-top: 0; border-top: 1px solid #ecf0f5; }
+.news-panel .venue { color: #1b50d3; font-weight: 700; }
+
 @media (max-width: 44rem) {
   nav { flex-wrap: wrap; min-height: auto; padding-block: 1.25rem; }
   nav ul { column-gap: 1.25rem; }
@@ -181,4 +194,5 @@ footer { padding-block: 4.5rem 2rem; font-size: 1rem; color: var(--muted); }
   section, #about { padding-block: 1rem; }
   h2, .note { break-after: avoid; }
   .entries > li { break-inside: avoid; }
+  .news-panel { max-block-size: none; overflow: visible; }
 }
