@@ -61,6 +61,7 @@ nav ul {
   color: var(--body);
 }
 nav li a { display: inline-block; padding-block: .5rem; }
+nav a[aria-current="page"] { color: var(--green); font-weight: 600; }
 .projects-nav { display: none; }
 body:has(#projects:not([hidden])) .projects-nav { display: list-item; }
 
@@ -117,6 +118,19 @@ h1 { font-size: 2.75rem; }
 .links li + li::before { content: "/"; margin-inline: .65rem; color: #929993; }
 
 h2 { font-size: 1.85rem; margin-bottom: 1.6rem; }
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem .75rem;
+  margin-bottom: 1.6rem;
+}
+.section-heading h2 { margin-bottom: 0; }
+.section-heading a {
+  color: var(--green);
+  font: 600 .875rem/1.55 var(--sans);
+}
+.publication-page p { margin-top: 1rem; color: var(--muted); }
 .note {
   font-size: .96rem;
   font-style: italic;
@@ -138,7 +152,7 @@ h3 { font-size: 1.125rem; font-weight: 500; }
 .roles dd span { margin-left: .45rem; color: var(--muted); font-size: 1rem; }
 footer { padding-block: 4.5rem 2rem; font-size: 1rem; color: var(--muted); }
 
-#news .entries > li + li { margin-top: .75rem; }
+#news .entries > li + li { margin-top: .48rem; }
 #news .venue { color: var(--green); font-weight: 700; }
 
 @media (max-width: 44rem) {
