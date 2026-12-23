@@ -94,13 +94,13 @@ h1 { font-size: 2.75rem; }
 .interests { margin-top: .75rem; }
 .bio { font-size: 1.094rem; line-height: 1.58; color: var(--body); }
 .bio > p + p { margin-top: .88rem; }
-.bio p a[href], .links a[href] {
+.bio p a[href], .links a[href], #news a[href] {
   text-decoration: underline;
   text-underline-offset: .18em;
   text-decoration-color: #a8b7af;
   text-decoration-thickness: 1px;
 }
-.bio p a[href]:hover, .links a[href]:hover { text-decoration-color: currentColor; }
+.bio p a[href]:hover, .links a[href]:hover, #news a[href]:hover { text-decoration-color: currentColor; }
 .bio > p.email {
   margin-top: 1.9rem;
   font: .875rem/1.7 Consolas, "Courier New", monospace;
