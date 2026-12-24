@@ -18,7 +18,7 @@ async function showVisitorMap() {
   const views = new Map(countries.map(({ country, views }) => [country, views]));
   const highest = Math.max(...views.values());
   const total = [...views.values()].reduce((sum, count) => sum + count, 0);
-  status.textContent = `${formatNumber.format(total)} recorded page views across ${views.size} ${views.size === 1 ? "country or region" : "countries and regions"}.`;
+  status.textContent = `${formatNumber.format(total)} recorded page ${total === 1 ? "view" : "views"} across ${views.size} ${views.size === 1 ? "country or region" : "countries and regions"}.`;
   for (const { country, views: count } of countries.slice(0, 6)) {
     const item = document.createElement("li");
     item.textContent = `${regionNames.of(country)} · ${formatNumber.format(count)}`;
