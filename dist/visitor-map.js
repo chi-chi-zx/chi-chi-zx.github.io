@@ -1,3 +1,5 @@
+const publicSite = location.origin === "https://chi-chi-zx.github.io";
+const visitorsApi = publicSite ? "https://zhixiang-visitor-api.cameradirect-9721.chatgpt.site/" : new URL(".", document.baseURI);
 const mapContainer = document.getElementById("visitor-world");
 const status = document.getElementById("visitor-status");
 const countryList = document.getElementById("visitor-countries");
@@ -7,7 +9,7 @@ const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
 async function showVisitorMap() {
   if (!/^https?:$/.test(location.protocol)) return;
 
-  const summary = await fetch("api/visitors", { headers: { Accept: "application/json" } });
+  const summary = await fetch(new URL("api/visitors", visitorsApi), { headers: { Accept: "application/json" } });
   if (!summary.ok) throw new Error("Could not load visitor totals.");
   const { countries } = await summary.json();
   if (!countries.length) {
@@ -41,6 +43,23 @@ async function showVisitorMap() {
   mapContainer.replaceChildren(map);
 }
 
-showVisitorMap().catch(() => {
-  status.textContent = "Visitor totals are currently unavailable.";
+async function loadVisitorStats() {
+  if (!/^https?:$/.test(location.protocol)) return;
+  if (publicSite) {
+    try {
+      await fetch(new URL("api/visit", visitorsApi), {
+        method: "POST",
+        credentials: "omit",
+        keepalive: true,
+        signal: AbortSignal.timeout(5000),
+      });
+    } catch {
+      // A failed count should never prevent the page from displaying.
+    }
+  }
+  if (mapContainer) await showVisitorMap();
+}
+
+loadVisitorStats().catch(() => {
+  if (status) status.textContent = "Visitor totals are currently unavailable.";
 });

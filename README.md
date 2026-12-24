@@ -23,4 +23,4 @@
 
 ## 访客地图
 
-国界图来自 [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)。Sites 使用 `node worker/build.mjs` 构建 Worker。Worker 读取托管平台提供的国家代码，在 D1 累加页面浏览量，不存储 IP 地址、浏览器标识或单次访问记录。静态托管可显示地图底图，实时统计需要同源的 `api/visitors` 接口。
+国界图来自 [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)。Sites 使用 `node worker/build.mjs` 构建 Worker。Worker 读取托管平台提供的国家代码，在 D1 累加页面浏览量，不存储 IP 地址、浏览器标识或单次访问记录。GitHub Pages 通过独立的[访客统计接口](https://zhixiang-visitor-api.cameradirect-9721.chatgpt.site/)记录主页与论文页的国家级浏览量。
